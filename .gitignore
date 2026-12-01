@@ -33,3 +33,14 @@ data/
 
 # Model outputs
 models/
+
+# Deep learning training logs
+capstone_dl/notebooks/runs/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
